@@ -36,9 +36,9 @@ dependencies = [
 
 [[package]]
 name = "actix-http"
-version = "3.22.1"
+version = "3.22.3"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "ef789744a2e6e678dd2dee90b2aecc084022709378f28d9d0eee6d7d299e36b8"
+checksum = "538e4a072ba8ac33259db2fbacd60d6a800a0253e47d90f3ae992bbaca7838d6"
 dependencies = [
  "actix-codec",
  "actix-service",
@@ -56,6 +56,7 @@ dependencies = [
  "http 0.2.12",
  "httparse",
  "httpdate",
+ "impl-more",
  "itoa",
  "language-tags",
  "mime",
@@ -142,9 +143,9 @@ dependencies = [
 
 [[package]]
 name = "actix-web"
-version = "4.20.0"
+version = "4.21.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "618475ea8d22e5ad6e8aefaf9f56253b6ad856a7522716bea0b48bbb772341ff"
+checksum = "c6e038cbbf0d2448cce380005ce6a80bcf83acc9e28cd153b372481968c90cda"
 dependencies = [
  "actix-codec",
  "actix-http",
@@ -2042,9 +2043,9 @@ dependencies = [
 
 [[package]]
 name = "ipnet"
-version = "2.12.2"
+version = "2.12.3"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "791930b43c0d5973160d90a8f3894509f2b273430f5c5c73b668636d0287c5c0"
+checksum = "007d6e6b91097094791302ccc6cd0588e0700ddac5c6829035bcd71eff4dc433"
 
 [[package]]
 name = "is_terminal_polyfill"
@@ -2193,9 +2194,9 @@ dependencies = [
 
 [[package]]
 name = "lettre"
-version = "0.11.24"
+version = "0.11.25"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "f294f3d7cdb313e578acef7d7727d4e8d897e0fcd0d6d58c19959cec95073f19"
+checksum = "15000d8223b52e56d577590183331413c0ef732ebdd9c9b6aebce15824aba899"
 dependencies = [
  "async-trait",
  "base64 0.23.1",
