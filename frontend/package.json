@@ -17,17 +17,17 @@
   },
   "devDependencies": {
     "@axe-core/playwright": "4.14.1",
-    "@playwright/test": "1.66.0",
+    "@playwright/test": "1.66.1",
     "@sveltejs/adapter-node": "^6.0.7",
-    "@sveltejs/kit": "^3.5.2",
+    "@sveltejs/kit": "^3.5.3",
     "@sveltejs/vite-plugin-svelte": "^7.3.3",
     "@types/node": "^26.6.12",
     "@vitest/coverage-v8": "5.1.2",
     "fake-indexeddb": "^6.2.9",
-    "svelte": "^5.60.2",
-    "svelte-check": "^4.7.9",
+    "svelte": "^5.61.1",
+    "svelte-check": "^4.8.1",
     "typescript": "^6.0.3",
-    "vite": "^8.4.2",
+    "vite": "^8.4.4",
     "vitest": "^5.1.2"
   },
   "type": "module",
@@ -35,8 +35,8 @@
     "#lib/*": "./src/lib/*"
   },
   "dependencies": {
-    "@fontsource-variable/inter": "5.3.1",
+    "@fontsource-variable/inter": "5.3.2",
     "@fontsource-variable/jetbrains-mono": "5.3.1",
-    "tfhe": "1.8.2"
+    "tfhe": "1.9.0"
   }
 }
