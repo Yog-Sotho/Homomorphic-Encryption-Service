@@ -25,6 +25,10 @@ ignore = [
   # nonces after fork(); the `private` feature is not enabled and PrivateJar
   # is unused. Remove on migration to actix-web cookies-0_18.
   { id = "RUSTSEC-2026-0594", reason = "private feature not enabled; PrivateJar unused" },
+  # chrono 0.4.46 is a direct dependency, now unmaintained upstream.
+  # No vulnerability; migration to jiff/time is planned work, not a CI fix.
+  # Remove once chrono is replaced.
+  { id = "RUSTSEC-2026-0543", reason = "direct dep, unmaintained only; replace with jiff/time" },
 ]
 
 [licenses]
